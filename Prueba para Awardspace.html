@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio de Práctica - AwardSpace</title>
+</head>
+<body bgcolor="#F4F6F9" text="#222222">
+
+    <!-- Encabezado principal -->
+    <table width="100%" bgcolor="#1E293B" cellpadding="20" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <font color="#FFFFFF" face="Arial, sans-serif">
+                    <h1>Mi Proyecto Web en AwardSpace</h1>
+                    <p>Página creada 100% con HTML puro (sin base de datos)</p>
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Menú de navegación -->
+    <table width="100%" bgcolor="#334155" cellpadding="10" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <font face="Arial, sans-serif">
+                    <a href="#inicio"><font color="#FFFFFF"><b>Inicio</b></font></a> &nbsp;|&nbsp;
+                    <a href="#acerca"><font color="#FFFFFF"><b>Acerca de</b></font></a> &nbsp;|&nbsp;
+                    <a href="#proyectos"><font color="#FFFFFF"><b>Proyectos</b></font></a> &nbsp;|&nbsp;
+                    <a href="#contacto"><font color="#FFFFFF"><b>Contacto</b></font></a>
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Contenedor principal -->
+    <table width="85%" align="center" bgcolor="#FFFFFF" cellpadding="25" cellspacing="0" border="1" bordercolor="#CBD5E1">
+        <tr>
+            <td>
+                <font face="Arial, sans-serif">
+
+                    <!-- Sección Inicio -->
+                    <a name="inicio"></a>
+                    <h2>Bienvenido a mi sitio web</h2>
+                    <p>
+                        Esta es una página de prueba alojada en <b>AwardSpace</b>. Está diseñada utilizando únicamente etiquetas estándar de <b>HTML</b>, ideal para practicar estructura web, enlaces, tablas y formularios estáticos sin necesidad de configurar bases de datos ni lenguajes de servidor.
+                    </p>
+                    <hr>
+
+                    <!-- Sección Acerca de -->
+                    <a name="acerca"></a>
+                    <h2>Acerca de este proyecto</h2>
+                    <p>
+                        El objetivo de este archivo es servir como plantilla inicial (`index.html`) para subir mediante el <b>File Manager</b> de AwardSpace o vía FTP.
+                    </p>
+                    <ul>
+                        <li><b>100% Estático:</b> Carga rápida y sin dependencias externas.</li>
+                        <li><b>Fácil de editar:</b> Puedes modificar el texto directamente desde el panel de AwardSpace.</li>
+                        <li><b>Compatible:</b> Funciona en cualquier navegador web moderno.</li>
+                    </ul>
+                    <hr>
+
+                    <!-- Sección Proyectos -->
+                    <a name="proyectos"></a>
+                    <h2>Tabla de Prácticas</h2>
+                    <table width="100%" cellpadding="10" cellspacing="0" border="1" bordercolor="#94A3B8">
+                        <tr bgcolor="#E2E8F0">
+                            <th align="left">Práctica</th>
+                            <th align="left">Descripción</th>
+                            <th align="center">Estado</th>
+                        </tr>
+                        <tr>
+                            <td>Práctica 1</td>
+                            <td>Estructura básica de HTML y encabezados</td>
+                            <td align="center">Completado</td>
+                        </tr>
+                        <tr>
+                            <td>Práctica 2</td>
+                            <td>Uso de tablas, listas y enlaces internos</td>
+                            <td align="center">Completado</td>
+                        </tr>
+                        <tr>
+                            <td>Práctica 3</td>
+                            <td>Formulario de contacto estático</td>
+                            <td align="center">En progreso</td>
+                        </tr>
+                    </table>
+                    <br>
+                    <hr>
+
+                    <!-- Sección Contacto -->
+                    <a name="contacto"></a>
+                    <h2>Formulario de Contacto (Simulación)</h2>
+                    <p><i>Nota: Al no usar base de datos ni PHP, este formulario abre el cliente de correo predeterminado o muestra la estructura visual de entrada de datos.</i></p>
+                    
+                    <form action="mailto:ejemplo@tudominio.com" method="post" enctype="text/plain">
+                        <table cellpadding="8" cellspacing="0" border="0">
+                            <tr>
+                                <td><b>Nombre:</b></td>
+                                <td><input type="text" name="nombre" size="35" placeholder="Escribe tu nombre" required></td>
+                            </tr>
+                            <tr>
+                                <td><b>Correo:</b></td>
+                                <td><input type="email" name="correo" size="35" placeholder="tu@correo.com" required></td>
+                            </tr>
+                            <tr>
+                                <td valign="top"><b>Mensaje:</b></td>
+                                <td><textarea name="mensaje" rows="4" cols="37" placeholder="Escribe tu mensaje aquí..."></textarea></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td>
+                                    <input type="submit" value="Enviar Mensaje">
+                                    <input type="reset" value="Limpiar">
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Pie de página -->
+    <table width="100%" bgcolor="#1E293B" cellpadding="15" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <font color="#CBD5E1" face="Arial, sans-serif" size="2">
+                    &copy; 2026 - Sitio de Práctica en AwardSpace | Creado con HTML puro
+                </font>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
